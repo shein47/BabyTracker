@@ -1,0 +1,597 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF272D1B2E4DB29B00C28527 /* BabyTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF272D1A2E4DB29B00C28527 /* BabyTrackerApp.swift */; };
+		BF272D1D2E4DB29B00C28527 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF272D1C2E4DB29B00C28527 /* ContentView.swift */; };
+		BF272D1F2E4DB29B00C28527 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF272D1E2E4DB29B00C28527 /* Item.swift */; };
+		BF272D212E4DB29C00C28527 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF272D202E4DB29C00C28527 /* Assets.xcassets */; };
+		BF272D242E4DB29C00C28527 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BF272D232E4DB29C00C28527 /* Preview Assets.xcassets */; };
+		BF272D2E2E4DB29C00C28527 /* BabyTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF272D2D2E4DB29C00C28527 /* BabyTrackerTests.swift */; };
+		BF272D382E4DB29C00C28527 /* BabyTrackerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF272D372E4DB29C00C28527 /* BabyTrackerUITests.swift */; };
+		BF272D3A2E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF272D392E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift */; };
+		BF272D472E4DB50600C28527 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BF272D462E4DB50600C28527 /* Launch Screen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BF272D2A2E4DB29C00C28527 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BF272D0F2E4DB29B00C28527 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BF272D162E4DB29B00C28527;
+			remoteInfo = BabyTracker;
+		};
+		BF272D342E4DB29C00C28527 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BF272D0F2E4DB29B00C28527 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BF272D162E4DB29B00C28527;
+			remoteInfo = BabyTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BF272D172E4DB29B00C28527 /* BabyTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BabyTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF272D1A2E4DB29B00C28527 /* BabyTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyTrackerApp.swift; sourceTree = "<group>"; };
+		BF272D1C2E4DB29B00C28527 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BF272D1E2E4DB29B00C28527 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		BF272D202E4DB29C00C28527 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BF272D232E4DB29C00C28527 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		BF272D292E4DB29C00C28527 /* BabyTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF272D2D2E4DB29C00C28527 /* BabyTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyTrackerTests.swift; sourceTree = "<group>"; };
+		BF272D332E4DB29C00C28527 /* BabyTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF272D372E4DB29C00C28527 /* BabyTrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyTrackerUITests.swift; sourceTree = "<group>"; };
+		BF272D392E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyTrackerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		BF272D462E4DB50600C28527 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BF272D142E4DB29B00C28527 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF272D262E4DB29C00C28527 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF272D302E4DB29C00C28527 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BF272D0E2E4DB29B00C28527 = {
+			isa = PBXGroup;
+			children = (
+				BF272D192E4DB29B00C28527 /* BabyTracker */,
+				BF272D2C2E4DB29C00C28527 /* BabyTrackerTests */,
+				BF272D362E4DB29C00C28527 /* BabyTrackerUITests */,
+				BF272D182E4DB29B00C28527 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BF272D182E4DB29B00C28527 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BF272D172E4DB29B00C28527 /* BabyTracker.app */,
+				BF272D292E4DB29C00C28527 /* BabyTrackerTests.xctest */,
+				BF272D332E4DB29C00C28527 /* BabyTrackerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BF272D192E4DB29B00C28527 /* BabyTracker */ = {
+			isa = PBXGroup;
+			children = (
+				BF272D1A2E4DB29B00C28527 /* BabyTrackerApp.swift */,
+				BF272D1C2E4DB29B00C28527 /* ContentView.swift */,
+				BF272D1E2E4DB29B00C28527 /* Item.swift */,
+				BF272D202E4DB29C00C28527 /* Assets.xcassets */,
+				BF272D222E4DB29C00C28527 /* Preview Content */,
+				BF272D462E4DB50600C28527 /* Launch Screen.storyboard */,
+			);
+			path = BabyTracker;
+			sourceTree = "<group>";
+		};
+		BF272D222E4DB29C00C28527 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				BF272D232E4DB29C00C28527 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		BF272D2C2E4DB29C00C28527 /* BabyTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				BF272D2D2E4DB29C00C28527 /* BabyTrackerTests.swift */,
+			);
+			path = BabyTrackerTests;
+			sourceTree = "<group>";
+		};
+		BF272D362E4DB29C00C28527 /* BabyTrackerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				BF272D372E4DB29C00C28527 /* BabyTrackerUITests.swift */,
+				BF272D392E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift */,
+			);
+			path = BabyTrackerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BF272D162E4DB29B00C28527 /* BabyTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF272D3D2E4DB29C00C28527 /* Build configuration list for PBXNativeTarget "BabyTracker" */;
+			buildPhases = (
+				BF272D132E4DB29B00C28527 /* Sources */,
+				BF272D142E4DB29B00C28527 /* Frameworks */,
+				BF272D152E4DB29B00C28527 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BabyTracker;
+			productName = BabyTracker;
+			productReference = BF272D172E4DB29B00C28527 /* BabyTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BF272D282E4DB29C00C28527 /* BabyTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF272D402E4DB29C00C28527 /* Build configuration list for PBXNativeTarget "BabyTrackerTests" */;
+			buildPhases = (
+				BF272D252E4DB29C00C28527 /* Sources */,
+				BF272D262E4DB29C00C28527 /* Frameworks */,
+				BF272D272E4DB29C00C28527 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BF272D2B2E4DB29C00C28527 /* PBXTargetDependency */,
+			);
+			name = BabyTrackerTests;
+			productName = BabyTrackerTests;
+			productReference = BF272D292E4DB29C00C28527 /* BabyTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BF272D322E4DB29C00C28527 /* BabyTrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF272D432E4DB29C00C28527 /* Build configuration list for PBXNativeTarget "BabyTrackerUITests" */;
+			buildPhases = (
+				BF272D2F2E4DB29C00C28527 /* Sources */,
+				BF272D302E4DB29C00C28527 /* Frameworks */,
+				BF272D312E4DB29C00C28527 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BF272D352E4DB29C00C28527 /* PBXTargetDependency */,
+			);
+			name = BabyTrackerUITests;
+			productName = BabyTrackerUITests;
+			productReference = BF272D332E4DB29C00C28527 /* BabyTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BF272D0F2E4DB29B00C28527 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					BF272D162E4DB29B00C28527 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					BF272D282E4DB29C00C28527 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = BF272D162E4DB29B00C28527;
+					};
+					BF272D322E4DB29C00C28527 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = BF272D162E4DB29B00C28527;
+					};
+				};
+			};
+			buildConfigurationList = BF272D122E4DB29B00C28527 /* Build configuration list for PBXProject "BabyTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BF272D0E2E4DB29B00C28527;
+			productRefGroup = BF272D182E4DB29B00C28527 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BF272D162E4DB29B00C28527 /* BabyTracker */,
+				BF272D282E4DB29C00C28527 /* BabyTrackerTests */,
+				BF272D322E4DB29C00C28527 /* BabyTrackerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BF272D152E4DB29B00C28527 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF272D472E4DB50600C28527 /* Launch Screen.storyboard in Resources */,
+				BF272D242E4DB29C00C28527 /* Preview Assets.xcassets in Resources */,
+				BF272D212E4DB29C00C28527 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF272D272E4DB29C00C28527 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF272D312E4DB29C00C28527 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BF272D132E4DB29B00C28527 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF272D1D2E4DB29B00C28527 /* ContentView.swift in Sources */,
+				BF272D1F2E4DB29B00C28527 /* Item.swift in Sources */,
+				BF272D1B2E4DB29B00C28527 /* BabyTrackerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF272D252E4DB29C00C28527 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF272D2E2E4DB29C00C28527 /* BabyTrackerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF272D2F2E4DB29C00C28527 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF272D382E4DB29C00C28527 /* BabyTrackerUITests.swift in Sources */,
+				BF272D3A2E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BF272D2B2E4DB29C00C28527 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BF272D162E4DB29B00C28527 /* BabyTracker */;
+			targetProxy = BF272D2A2E4DB29C00C28527 /* PBXContainerItemProxy */;
+		};
+		BF272D352E4DB29C00C28527 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BF272D162E4DB29B00C28527 /* BabyTracker */;
+			targetProxy = BF272D342E4DB29C00C28527 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BF272D3B2E4DB29C00C28527 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BF272D3C2E4DB29C00C28527 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BF272D3E2E4DB29C00C28527 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BabyTracker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shaheen.BabyTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BF272D3F2E4DB29C00C28527 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BabyTracker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shaheen.BabyTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BF272D412E4DB29C00C28527 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shaheen.BabyTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BabyTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BabyTracker";
+			};
+			name = Debug;
+		};
+		BF272D422E4DB29C00C28527 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shaheen.BabyTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BabyTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BabyTracker";
+			};
+			name = Release;
+		};
+		BF272D442E4DB29C00C28527 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shaheen.BabyTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BabyTracker;
+			};
+			name = Debug;
+		};
+		BF272D452E4DB29C00C28527 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shaheen.BabyTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BabyTracker;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BF272D122E4DB29B00C28527 /* Build configuration list for PBXProject "BabyTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF272D3B2E4DB29C00C28527 /* Debug */,
+				BF272D3C2E4DB29C00C28527 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BF272D3D2E4DB29C00C28527 /* Build configuration list for PBXNativeTarget "BabyTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF272D3E2E4DB29C00C28527 /* Debug */,
+				BF272D3F2E4DB29C00C28527 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BF272D402E4DB29C00C28527 /* Build configuration list for PBXNativeTarget "BabyTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF272D412E4DB29C00C28527 /* Debug */,
+				BF272D422E4DB29C00C28527 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BF272D432E4DB29C00C28527 /* Build configuration list for PBXNativeTarget "BabyTrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF272D442E4DB29C00C28527 /* Debug */,
+				BF272D452E4DB29C00C28527 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BF272D0F2E4DB29B00C28527 /* Project object */;
+}
