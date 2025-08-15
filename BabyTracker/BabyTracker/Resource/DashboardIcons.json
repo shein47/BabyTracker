@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Profile"
+  },
+  {
+    "id": 2,
+    "name": "Pics"
+  },
+  {
+    "id": 3,
+    "name": "Memories"
+  },
+  {
+    "id": 4,
+    "name": "Health"
+  }
+]

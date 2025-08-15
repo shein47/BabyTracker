@@ -1,17 +1,17 @@
 {
   "images" : [
     {
-      "filename" : "splash_bottom.png",
+      "filename" : "dashboard_bg.jpeg",
       "idiom" : "universal",
       "scale" : "1x"
     },
     {
-      "filename" : "splash_bottom 1.png",
+      "filename" : "dashboard_bg 1.jpeg",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
-      "filename" : "splash_bottom 2.png",
+      "filename" : "dashboard_bg 2.jpeg",
       "idiom" : "universal",
       "scale" : "3x"
     }
