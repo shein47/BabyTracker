@@ -16,17 +16,17 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="splash_baby" translatesAutoresizingMaskIntoConstraints="NO" id="Urd-dh-P9i">
-                                <rect key="frame" x="0.0" y="12.666666666666686" width="393" height="852"/>
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                                 <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                             </imageView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="Bcu-3y-fUS"/>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                         <constraints>
-                            <constraint firstItem="Urd-dh-P9i" firstAttribute="centerX" secondItem="Bcu-3y-fUS" secondAttribute="centerX" id="QFG-ON-HnG"/>
-                            <constraint firstItem="Urd-dh-P9i" firstAttribute="height" secondItem="Ze5-6b-2t3" secondAttribute="height" id="Qlo-IQ-f7r"/>
-                            <constraint firstItem="Urd-dh-P9i" firstAttribute="width" secondItem="Ze5-6b-2t3" secondAttribute="width" id="YEY-ul-dhj"/>
-                            <constraint firstItem="Urd-dh-P9i" firstAttribute="centerY" secondItem="Bcu-3y-fUS" secondAttribute="centerY" id="zs2-N2-BLW"/>
+                            <constraint firstItem="Urd-dh-P9i" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="80r-z9-eih"/>
+                            <constraint firstAttribute="trailing" secondItem="Urd-dh-P9i" secondAttribute="trailing" id="JQF-O4-aqH"/>
+                            <constraint firstItem="Urd-dh-P9i" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="NO9-Vp-czO"/>
+                            <constraint firstAttribute="bottom" secondItem="Urd-dh-P9i" secondAttribute="bottom" id="UKx-76-gQ6"/>
                         </constraints>
                     </view>
                 </viewController>

@@ -19,6 +19,8 @@
 		BFBD42F92E4F2F7800D608B1 /* TrackerUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD42F82E4F2F7800D608B1 /* TrackerUtils.swift */; };
 		BFBD42FB2E4F349800D608B1 /* DashboardIcons.json in Resources */ = {isa = PBXBuildFile; fileRef = BFBD42FA2E4F349800D608B1 /* DashboardIcons.json */; };
 		BFBD42FE2E4F391D00D608B1 /* TrackerExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD42FD2E4F391D00D608B1 /* TrackerExtensions.swift */; };
+		BFBD43022E4F629A00D608B1 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD43012E4F629A00D608B1 /* DashboardViewModel.swift */; };
+		BFBD43042E4F632700D608B1 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD43032E4F632700D608B1 /* ProfileView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -54,6 +56,8 @@
 		BFBD42F82E4F2F7800D608B1 /* TrackerUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerUtils.swift; sourceTree = "<group>"; };
 		BFBD42FA2E4F349800D608B1 /* DashboardIcons.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = DashboardIcons.json; sourceTree = "<group>"; };
 		BFBD42FD2E4F391D00D608B1 /* TrackerExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerExtensions.swift; sourceTree = "<group>"; };
+		BFBD43012E4F629A00D608B1 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		BFBD43032E4F632700D608B1 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -154,6 +158,7 @@
 			isa = PBXGroup;
 			children = (
 				BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */,
+				BFBD43032E4F632700D608B1 /* ProfileView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -161,6 +166,7 @@
 		BF2A91962E4EFB91008A8D26 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
+				BFBD43012E4F629A00D608B1 /* DashboardViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -317,7 +323,9 @@
 				BFBD42F92E4F2F7800D608B1 /* TrackerUtils.swift in Sources */,
 				BF2A91982E4EFBE7008A8D26 /* DashboardView.swift in Sources */,
 				BFBD42F42E4F175A00D608B1 /* TrackerModel.swift in Sources */,
+				BFBD43022E4F629A00D608B1 /* DashboardViewModel.swift in Sources */,
 				BFBD42FE2E4F391D00D608B1 /* TrackerExtensions.swift in Sources */,
+				BFBD43042E4F632700D608B1 /* ProfileView.swift in Sources */,
 				BF272D1B2E4DB29B00C28527 /* BabyTrackerApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

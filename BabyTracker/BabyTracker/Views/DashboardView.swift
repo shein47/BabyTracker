@@ -18,38 +18,42 @@ struct DashboardView: View {
     @State private var visibleItems: Set<Int> = []
     
     var body: some View {
-        ZStack {
-            Image("dashboard_bg")
-                .resizable()
-                .aspectRatio(contentMode: .fill)
-                .ignoresSafeArea()
-            VStack {
-                Spacer()
-                LazyVGrid(columns: columns, spacing: 20) {
-                    ForEach(items) { item in
-                        Circle()
-                            .fill(Color(hex: "#c1b3a0"))
-                            .frame(width: 150, height: 150)
-                            .overlay(
-                                Text(item.name)
-                                    .font(.title3)
-                                    .foregroundColor(.white)
-                            )
-                            .scaleEffect(visibleItems.contains(item.id) ? 1 : 0.6)
-                            .opacity(visibleItems.contains(item.id) ? 1 : 0)
-                            .animation(
-                                .spring(response: 0.4, dampingFraction: 0.6)
-                                .delay(Double(item.id) * 0.05),
-                                value: visibleItems
-                            )
-                            .onTapGesture {
-                                print("Clicked: \(item.name)")
+        NavigationStack {
+            ZStack {
+                Image("dashboard_bg")
+                    .resizable()
+                    .aspectRatio(contentMode: .fill)
+                    .ignoresSafeArea()
+                VStack {
+                    Spacer()
+                    LazyVGrid(columns: columns, spacing: 20) {
+                        ForEach(items) { item in
+                            NavigationLink(value: item.id) {
+                                Circle()
+                                    .fill(Color(hex: "#c1b3a0"))
+                                    .frame(width: 150, height: 150)
+                                    .overlay(
+                                        Text(item.name)
+                                            .font(.title3)
+                                            .foregroundColor(.white)
+                                    )
+                                    .scaleEffect(visibleItems.contains(item.id) ? 1 : 0.6)
+                                    .opacity(visibleItems.contains(item.id) ? 1 : 0)
+                                    .animation(
+                                        .spring(response: 0.4, dampingFraction: 0.6)
+                                        .delay(Double(item.id) * 0.05),
+                                        value: visibleItems
+                                    )
                             }
+                        }
                     }
+                    Spacer()
                 }
-                Spacer()
+                .padding([.leading, .trailing], 40)
             }
-            .padding([.leading, .trailing], 40)
+            .navigationDestination(for: Int.self) { idx in
+                DashboardViewModel().getDetailView(for: idx)
+            }
         }
         .onAppear {
             items = TrackerUtils().loadDashboardItems()
