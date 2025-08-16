@@ -55,6 +55,7 @@ struct DashboardView: View {
                 DashboardViewModel().getDetailView(for: idx)
             }
         }
+        .tint(.black)
         .onAppear {
             items = TrackerUtils().loadDashboardItems()
             for item in items {

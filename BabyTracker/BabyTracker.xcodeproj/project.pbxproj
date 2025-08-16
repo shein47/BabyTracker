@@ -15,6 +15,7 @@
 		BF272D3A2E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF272D392E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift */; };
 		BF272D472E4DB50600C28527 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BF272D462E4DB50600C28527 /* Launch Screen.storyboard */; };
 		BF2A91982E4EFBE7008A8D26 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */; };
+		BF88DA9D2E50C8140097DA29 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */; };
 		BFBD42F42E4F175A00D608B1 /* TrackerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD42F32E4F175A00D608B1 /* TrackerModel.swift */; };
 		BFBD42F92E4F2F7800D608B1 /* TrackerUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD42F82E4F2F7800D608B1 /* TrackerUtils.swift */; };
 		BFBD42FB2E4F349800D608B1 /* DashboardIcons.json in Resources */ = {isa = PBXBuildFile; fileRef = BFBD42FA2E4F349800D608B1 /* DashboardIcons.json */; };
@@ -52,6 +53,7 @@
 		BF272D392E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyTrackerUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		BF272D462E4DB50600C28527 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 		BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
 		BFBD42F32E4F175A00D608B1 /* TrackerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerModel.swift; sourceTree = "<group>"; };
 		BFBD42F82E4F2F7800D608B1 /* TrackerUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerUtils.swift; sourceTree = "<group>"; };
 		BFBD42FA2E4F349800D608B1 /* DashboardIcons.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = DashboardIcons.json; sourceTree = "<group>"; };
@@ -159,6 +161,7 @@
 			children = (
 				BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */,
 				BFBD43032E4F632700D608B1 /* ProfileView.swift */,
+				BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -322,6 +325,7 @@
 			files = (
 				BFBD42F92E4F2F7800D608B1 /* TrackerUtils.swift in Sources */,
 				BF2A91982E4EFBE7008A8D26 /* DashboardView.swift in Sources */,
+				BF88DA9D2E50C8140097DA29 /* EditProfileView.swift in Sources */,
 				BFBD42F42E4F175A00D608B1 /* TrackerModel.swift in Sources */,
 				BFBD43022E4F629A00D608B1 /* DashboardViewModel.swift in Sources */,
 				BFBD42FE2E4F391D00D608B1 /* TrackerExtensions.swift in Sources */,
