@@ -16,6 +16,8 @@
 		BF272D472E4DB50600C28527 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BF272D462E4DB50600C28527 /* Launch Screen.storyboard */; };
 		BF2A91982E4EFBE7008A8D26 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */; };
 		BF88DA9D2E50C8140097DA29 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */; };
+		BFA98B7C2E52E231002AE074 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFA98B7B2E52E231002AE074 /* ImagePicker.swift */; };
+		BFA98B7E2E52EA73002AE074 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFA98B7D2E52EA73002AE074 /* Constants.swift */; };
 		BFBD42F42E4F175A00D608B1 /* TrackerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD42F32E4F175A00D608B1 /* TrackerModel.swift */; };
 		BFBD42F92E4F2F7800D608B1 /* TrackerUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFBD42F82E4F2F7800D608B1 /* TrackerUtils.swift */; };
 		BFBD42FB2E4F349800D608B1 /* DashboardIcons.json in Resources */ = {isa = PBXBuildFile; fileRef = BFBD42FA2E4F349800D608B1 /* DashboardIcons.json */; };
@@ -54,6 +56,8 @@
 		BF272D462E4DB50600C28527 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 		BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		BFA98B7B2E52E231002AE074 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		BFA98B7D2E52EA73002AE074 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		BFBD42F32E4F175A00D608B1 /* TrackerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerModel.swift; sourceTree = "<group>"; };
 		BFBD42F82E4F2F7800D608B1 /* TrackerUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerUtils.swift; sourceTree = "<group>"; };
 		BFBD42FA2E4F349800D608B1 /* DashboardIcons.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = DashboardIcons.json; sourceTree = "<group>"; };
@@ -187,6 +191,8 @@
 			children = (
 				BFBD42F82E4F2F7800D608B1 /* TrackerUtils.swift */,
 				BFBD42FD2E4F391D00D608B1 /* TrackerExtensions.swift */,
+				BFA98B7B2E52E231002AE074 /* ImagePicker.swift */,
+				BFA98B7D2E52EA73002AE074 /* Constants.swift */,
 			);
 			path = Helper;
 			sourceTree = "<group>";
@@ -326,7 +332,9 @@
 				BFBD42F92E4F2F7800D608B1 /* TrackerUtils.swift in Sources */,
 				BF2A91982E4EFBE7008A8D26 /* DashboardView.swift in Sources */,
 				BF88DA9D2E50C8140097DA29 /* EditProfileView.swift in Sources */,
+				BFA98B7C2E52E231002AE074 /* ImagePicker.swift in Sources */,
 				BFBD42F42E4F175A00D608B1 /* TrackerModel.swift in Sources */,
+				BFA98B7E2E52EA73002AE074 /* Constants.swift in Sources */,
 				BFBD43022E4F629A00D608B1 /* DashboardViewModel.swift in Sources */,
 				BFBD42FE2E4F391D00D608B1 /* TrackerExtensions.swift in Sources */,
 				BFBD43042E4F632700D608B1 /* ProfileView.swift in Sources */,
@@ -496,6 +504,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"BabyTracker/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to select an image.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -525,6 +534,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"BabyTracker/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to select an image.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

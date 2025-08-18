@@ -76,7 +76,7 @@ struct ProfileView: View {
                 Spacer()
             }
         }
-        .navigationTitle("Profile")
+        .navigationTitle(NavigationTitle.profile)
         .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(isPresented: $navigateToEdit) {
             EditProfileView()
