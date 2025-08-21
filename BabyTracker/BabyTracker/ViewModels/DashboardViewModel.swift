@@ -9,7 +9,6 @@ import Foundation
 import SwiftUI
 
 class DashboardViewModel {
-    
     func getDetailView(for index: Int) -> some View {
         switch index {
         case 1:

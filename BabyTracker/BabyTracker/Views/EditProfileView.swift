@@ -6,35 +6,43 @@
 //
 
 import SwiftUI
+import SwiftData
 
 struct EditProfileView: View {
     @State private var selectedDate = Date()
     @State private var selectedTime = Date()
     @Environment(\.dismiss) var dismiss
-
+    @Environment(\.modelContext) private var context
+    var profileTask: ProfileDataModel
+    @State var profileImg: UIImage?
+    @State private var babyProfile: BabyProfile = BabyProfile(name: "",
+                                                              gender: "",
+                                                              dob: "",
+                                                              bornTime: "",
+                                                              weight: "")    
     var body: some View {
         ZStack {
-            Image("edit_profile_bg")
+            Image.editProfileBg
                 .resizable()
                 .aspectRatio(contentMode: .fill)
                 .ignoresSafeArea()
             HStack {
                 Spacer()
-                    .frame(width: 20)
+                    .frame(width: 30)
                 VStack {
-                    ImagePickerView()
-                    ProfileItemView(name: "Name:", placeholder: "Enter Baby Name")
-                    GenderRadioButtonView()
-                    ProfileItemView(name: "Baby Weight:", placeholder: "Enter Baby Weight(Kg)")
+                    ImagePickerView(selectedImage: $profileImg)
+                    ProfileItemView(name: ProfileConstant.name, placeholder: ProfileConstant.namePlaceholder, value: $babyProfile.name)
+                    GenderRadioButtonView(selectedOption: $babyProfile.gender)
+                    ProfileItemView(name: ProfileConstant.babyWeight, placeholder: ProfileConstant.weightPlaceholder, value: $babyProfile.weight)
                     DatePicker(selection: $selectedDate, displayedComponents: [.date]) {
-                        Text("Birth Date:")
-                            .foregroundColor(Color(hex: "#322820"))
+                        Text(ProfileConstant.dob)
+                            .foregroundColor(AppColors.espressoBrown)
                     }
                     Spacer()
                         .frame(height: 25)
                     DatePicker(selection: $selectedTime, displayedComponents: [.hourAndMinute]) {
-                        Text("Birth Time:")
-                            .foregroundColor(Color(hex: "#322820"))
+                        Text(ProfileConstant.tob)
+                            .foregroundColor(AppColors.espressoBrown)
                     }
                     Spacer()
                         .frame(height: 25)
@@ -42,11 +50,12 @@ struct EditProfileView: View {
                     //Save Button
                     Button(action: {
                         //Save Changes to SwiftData and dismiss
+                        saveData()
                         dismiss()
                     }) {
-                        Text("Save")
+                        Text(ProfileConstant.save)
                             .frame(width: 100, height: 50)
-                            .background(Color(hex: "#322820").opacity(0.5))
+                            .background(AppColors.espressoBrown.opacity(0.5))
                             .foregroundColor(.white)
                             .cornerRadius(10)
                     }
@@ -54,28 +63,57 @@ struct EditProfileView: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .center)
                 Spacer()
-                    .frame(width: 20)
+                    .frame(width: 30)
             }
+        }
+        .onAppear() {
+            populateSavedData()
         }
         .navigationTitle(NavigationTitle.editProfile)
         .navigationBarTitleDisplayMode(.inline)
     }
-}
-
-#Preview {
-    EditProfileView()
+    
+    func populateSavedData() {
+        babyProfile.name = profileTask.name
+        babyProfile.gender = profileTask.gender
+        babyProfile.dob = profileTask.dob
+        babyProfile.bornTime = profileTask.tob
+        babyProfile.weight = profileTask.weight
+        selectedDate = TrackerUtils.parseDateFromString(profileTask.dob) ?? Date()
+        selectedTime = TrackerUtils.parseTimeFrom12Hour(profileTask.tob) ?? Date()
+        
+        if let imgData = profileTask.imgData, let image = UIImage(data: imgData) {
+            profileImg = image
+        }
+    }
+    
+    func saveData() {
+        profileTask.name = babyProfile.name
+        profileTask.dob = TrackerUtils.getFormattedDate(selectedDate)
+        profileTask.tob = TrackerUtils.formatTimeTo12Hour(selectedTime)
+        profileTask.weight = babyProfile.weight
+        profileTask.gender = babyProfile.gender
+        if let img = profileImg, let imgData = TrackerUtils.imageToData(img) {
+            profileTask.imgData = imgData
+        }
+        
+        if profileTask.isNew {
+            profileTask.isNew = false
+            context.insert(profileTask)
+        }
+        try? context.save()
+    }
 }
 
 struct ProfileItemView: View {
     let name: String
     let placeholder: String
-
-    @State private var value: String = ""
+    @Binding var value: String
     
     var body: some View {
         VStack(alignment: .leading) {
             Text(name)
-                .foregroundColor(Color(hex: "#322820"))
+                .foregroundColor(AppColors.espressoBrown)
             TextField(placeholder, text: $value)
                 .textFieldStyle(RoundedBorderTextFieldStyle())
             Spacer()
@@ -86,14 +124,14 @@ struct ProfileItemView: View {
 
 //MARK: Gender Radio Button
 struct GenderRadioButtonView: View {
-    let options = ["Male", "Female"]
-    @State private var selectedOption = "Female"
+    let options = [ProfileConstant.male, ProfileConstant.female]
+    @Binding var selectedOption: String
     
     var body: some View {
         VStack {
             HStack {
-                Text("Gender:")
-                    .foregroundColor(Color(hex: "#322820"))
+                Text(ProfileConstant.gender)
+                    .foregroundColor(AppColors.espressoBrown)
                 Spacer()
             }
             HStack {
@@ -101,7 +139,7 @@ struct GenderRadioButtonView: View {
                     RadioButton(
                         label: option,
                         isSelected: selectedOption == option,
-                        addSpacer: option == "Male"
+                        addSpacer: option == ProfileConstant.male
                     ) {
                         selectedOption = option
                     }
@@ -122,8 +160,8 @@ struct RadioButton: View {
     var body: some View {
         Button(action: action) {
             HStack {
-                Image(systemName: isSelected ? "largecircle.fill.circle" : "circle")
-                    .foregroundColor(isSelected ? Color(hex: "#9b7c62") : .gray)
+                Image(systemName: isSelected ? AssetNames.filledCircle : AssetNames.circle)
+                    .foregroundColor(isSelected ? AppColors.camelBrown : .gray)
                 Text(label)
                     .foregroundColor(.primary)
                 if addSpacer {
@@ -138,7 +176,7 @@ struct RadioButton: View {
 
 //MARK: Baby Image Picker
 struct ImagePickerView: View {
-    @State private var selectedImage: UIImage?
+    @Binding var selectedImage: UIImage?
     @State private var showImagePicker = false
 
     var body: some View {
@@ -146,20 +184,20 @@ struct ImagePickerView: View {
             if let image = selectedImage {
                 Image(uiImage: image)
                     .resizable()
-                    .scaledToFit()
-                    .frame(height: 100)
-                    .cornerRadius(10)
+                    .aspectRatio(contentMode: .fill)
+                    .frame(width: 150, height: 150)
+                    .clipShape(Circle())
             } else {
                 Rectangle()
                     .fill(Color.gray.opacity(0.2))
                     .frame(width: 100, height: 100)
-                    .overlay(Text("No Image Selected"))
+                    .overlay(Text(ProfileConstant.noImgSelected))
             }
 
-            Button("Select Baby Image") {
+            Button(ProfileConstant.chooseBabyImg) {
                 showImagePicker = true
             }
-            .foregroundColor(Color(hex: "#322820"))
+            .foregroundColor(AppColors.espressoBrown)
             .padding()
         }
         .sheet(isPresented: $showImagePicker) {

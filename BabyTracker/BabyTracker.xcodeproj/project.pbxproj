@@ -15,6 +15,7 @@
 		BF272D3A2E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF272D392E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift */; };
 		BF272D472E4DB50600C28527 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BF272D462E4DB50600C28527 /* Launch Screen.storyboard */; };
 		BF2A91982E4EFBE7008A8D26 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */; };
+		BF4F8C162E5437F400A49126 /* ProfileDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF4F8C152E5437F400A49126 /* ProfileDataModel.swift */; };
 		BF88DA9D2E50C8140097DA29 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */; };
 		BFA98B7C2E52E231002AE074 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFA98B7B2E52E231002AE074 /* ImagePicker.swift */; };
 		BFA98B7E2E52EA73002AE074 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFA98B7D2E52EA73002AE074 /* Constants.swift */; };
@@ -55,6 +56,7 @@
 		BF272D392E4DB29C00C28527 /* BabyTrackerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyTrackerUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		BF272D462E4DB50600C28527 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
 		BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		BF4F8C152E5437F400A49126 /* ProfileDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDataModel.swift; sourceTree = "<group>"; };
 		BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
 		BFA98B7B2E52E231002AE074 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
 		BFA98B7D2E52EA73002AE074 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
@@ -156,6 +158,7 @@
 			isa = PBXGroup;
 			children = (
 				BFBD42F32E4F175A00D608B1 /* TrackerModel.swift */,
+				BF4F8C152E5437F400A49126 /* ProfileDataModel.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -335,6 +338,7 @@
 				BFA98B7C2E52E231002AE074 /* ImagePicker.swift in Sources */,
 				BFBD42F42E4F175A00D608B1 /* TrackerModel.swift in Sources */,
 				BFA98B7E2E52EA73002AE074 /* Constants.swift in Sources */,
+				BF4F8C162E5437F400A49126 /* ProfileDataModel.swift in Sources */,
 				BFBD43022E4F629A00D608B1 /* DashboardViewModel.swift in Sources */,
 				BFBD42FE2E4F391D00D608B1 /* TrackerExtensions.swift in Sources */,
 				BFBD43042E4F632700D608B1 /* ProfileView.swift in Sources */,

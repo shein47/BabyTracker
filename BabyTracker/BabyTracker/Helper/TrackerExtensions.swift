@@ -38,3 +38,10 @@ extension Color {
         self.init(.sRGB, red: r, green: g, blue: b, opacity: a)
     }
 }
+
+extension Image {
+    static let dashboardBg = Image("dashboard_bg")
+    static let profileBg = Image("profile_bg")
+    static let pencilEdit = Image("pencil_edit")
+    static let editProfileBg = Image("edit_profile_bg")
+}

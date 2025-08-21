@@ -20,7 +20,7 @@ struct DashboardView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                Image("dashboard_bg")
+                Image.dashboardBg
                     .resizable()
                     .aspectRatio(contentMode: .fill)
                     .ignoresSafeArea()
@@ -30,7 +30,7 @@ struct DashboardView: View {
                         ForEach(items) { item in
                             NavigationLink(value: item.id) {
                                 Circle()
-                                    .fill(Color(hex: "#c1b3a0"))
+                                    .fill(AppColors.sandstone)
                                     .frame(width: 150, height: 150)
                                     .overlay(
                                         Text(item.name)
@@ -57,7 +57,7 @@ struct DashboardView: View {
         }
         .tint(.black)
         .onAppear {
-            items = TrackerUtils().loadDashboardItems()
+            items = TrackerUtils.loadDashboardItems()
             for item in items {
                 DispatchQueue.main.asyncAfter(deadline: .now() + Double(item.id) * 0.05) {
                     visibleItems.insert(item.id)

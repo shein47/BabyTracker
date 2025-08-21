@@ -6,18 +6,22 @@
 //
 
 import SwiftUI
+import SwiftData
 
 struct ProfileView: View {
+    @Query var profileTask: [ProfileDataModel]
     @State private var navigateToEdit = false
-    @State private var babyProfile: BabyProfile = BabyProfile(name: "Nabeesath Shaheen",
-                                                              gender: "Female",
-                                                              dob: "28/07/1997",
-                                                              bornTime: "11:15 pm",
-                                                              weight: "2.8 Kg")
+    @State private var profileImg: UIImage = UIImage(named: AssetNames.bunny)!
+    @State private var babyProfile: BabyProfile = BabyProfile(name: "-",
+                                                              gender: "-",
+                                                              dob: "-",
+                                                              bornTime: "-",
+                                                              weight: "-")
+    @Environment(\.modelContext) private var context
     
     var body: some View {
         ZStack {
-            Image("profile_bg")
+            Image.profileBg
                 .resizable()
                 .aspectRatio(contentMode: .fill)
                 .ignoresSafeArea()
@@ -25,21 +29,21 @@ struct ProfileView: View {
                 HStack {
                     Spacer()
                         .frame(height: 2)
-                        .background(Color(hex: "#a58971"))
-                    Image("baby_bunny")
+                        .background(AppColors.profileBoundary)
+                    Image(uiImage: profileImg)
                         .resizable()
                         .aspectRatio(contentMode: .fill)
                         .frame(width: 150, height: 150)
                         .clipShape(Circle())
-                        .overlay(Circle().stroke(Color(hex: "#a58971"), lineWidth: 2))
+                        .overlay(Circle().stroke(AppColors.profileBoundary, lineWidth: 2))
                     Spacer()
                         .frame(height: 2)
-                        .background(Color(hex: "#a58971"))
+                        .background(AppColors.profileBoundary)
                 }
                 Text(babyProfile.name)
                     .font(.system(size: 20, weight: .light, design: .serif))
                     .italic()
-                    .foregroundColor(Color(hex: "#5f4c3c"))
+                    .foregroundColor(AppColors.coffeeBrown)
                 Spacer()
                     .frame(height: 10)
                 HStack {
@@ -49,7 +53,7 @@ struct ProfileView: View {
                         //MARK: Navigate to edit screen
                         navigateToEdit = true
                     }) {
-                        Image("pencil_edit")
+                        Image.pencilEdit
                             .resizable()
                             .aspectRatio(contentMode: .fill)
                     }
@@ -60,15 +64,15 @@ struct ProfileView: View {
                     Spacer()
                         .frame(width: 40)
                     VStack {
-                        ProfileDetailView(name: "Gender:", value: babyProfile.gender)
-                        ProfileDetailView(name: "Born Date:", value: babyProfile.dob)
-                        ProfileDetailView(name: "Born Time:", value: babyProfile.bornTime)
-                        ProfileDetailView(name: "Baby Weight:", value: babyProfile.weight)
+                        ProfileDetailView(name: ProfileConstant.gender, value: babyProfile.gender)
+                        ProfileDetailView(name: ProfileConstant.dob, value: babyProfile.dob)
+                        ProfileDetailView(name: ProfileConstant.tob, value: babyProfile.bornTime)
+                        ProfileDetailView(name: ProfileConstant.babyWeight, value: babyProfile.weight)
                         Spacer()
                             .frame(height: 20)
                     }
                     .frame(maxWidth: .infinity, alignment: .center)
-                    .background(Color(hex: "#ceccca").opacity(0.7))
+                    .background(AppColors.warmGray.opacity(0.7))
                     .cornerRadius(12)
                     Spacer()
                         .frame(width: 40)
@@ -76,11 +80,28 @@ struct ProfileView: View {
                 Spacer()
             }
         }
+        .onAppear() {
+            readSavedData()
+        }
         .navigationTitle(NavigationTitle.profile)
         .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(isPresented: $navigateToEdit) {
-            EditProfileView()
+            let task = ProfileDataModel(name: "", dob: "", tob: "", weight: "", gender: "", isNew: true)
+            EditProfileView(profileTask: self.profileTask.first ?? task)
          }
+    }
+    
+    func readSavedData() {
+        if let task = profileTask.first {
+            babyProfile.name = TrackerUtils.getHyphenIfEmptyString(for: task.name)
+            babyProfile.gender = TrackerUtils.getHyphenIfEmptyString(for: task.gender)
+            babyProfile.dob = TrackerUtils.getHyphenIfEmptyString(for: task.dob)
+            babyProfile.bornTime = TrackerUtils.getHyphenIfEmptyString(for: task.tob)
+            babyProfile.weight = TrackerUtils.getHyphenIfEmptyString(for: task.weight)
+            if let imgData = task.imgData, let image = UIImage(data: imgData) {
+                profileImg = image
+            }
+        }
     }
 }
 
@@ -95,11 +116,11 @@ struct ProfileDetailView: View {
             Text(name)
                 .font(.system(size: 18, weight: .light, design: .serif))
                 .italic()
-                .foregroundColor(Color(hex: "#786e65"))
+                .foregroundColor(AppColors.ashBrown)
             Text(value)
                 .font(.system(size: 16, weight: .light, design: .serif))
                 .italic()
-                .foregroundColor(Color(hex: "#433d38"))
+                .foregroundColor(AppColors.charcoalBrown)
         }
     }
 }
