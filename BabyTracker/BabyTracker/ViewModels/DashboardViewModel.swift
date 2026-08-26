@@ -9,18 +9,19 @@ import Foundation
 import SwiftUI
 
 class DashboardViewModel {
+    @ViewBuilder
     func getDetailView(for index: Int) -> some View {
         switch index {
         case 1:
-            return ProfileView()
-//        case 2:
-//            return
+            ProfileView()
+        case 2:
+            LittleBloomView()
 //        case 3:
 //            return
 //        case 4:
 //            return
         default:
-            return ProfileView()
+            ProfileView()
         }
     }
 }

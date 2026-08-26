@@ -15,6 +15,7 @@ enum AppConstants {
 struct NavigationTitle {
     static let profile = "Profile"
     static let editProfile = "Edit Profile"
+    static let littleBloom = "Little Bloom"
 }
 
 struct ProfileConstant {

@@ -44,4 +44,6 @@ extension Image {
     static let profileBg = Image("profile_bg")
     static let pencilEdit = Image("pencil_edit")
     static let editProfileBg = Image("edit_profile_bg")
+    static let babyPlaceholder = Image("baby_placeholder")
+    static let littleBloomBg = Image("little_bloom_bg")
 }
