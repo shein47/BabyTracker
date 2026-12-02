@@ -194,7 +194,7 @@ struct ImagePickerView: View {
                     .overlay(Text(ProfileConstant.noImgSelected))
             }
 
-            Button(ProfileConstant.chooseBabyImg) {
+            Button(ProfileConstant.chooseImg) {
                 showImagePicker = true
             }
             .foregroundColor(AppColors.espressoBrown)

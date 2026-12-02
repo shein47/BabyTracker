@@ -15,6 +15,8 @@ struct BabyTrackerApp: App {
         WindowGroup {
             DashboardView()
         }
-        .modelContainer(for: [ProfileDataModel.self, BabyGrowthModel.self])
+        .modelContainer(for: [ProfileDataModel.self,
+                              BabyGrowthModel.self,
+                              BabyJournelModel.self])
     }
 }

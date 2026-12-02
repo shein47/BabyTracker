@@ -16,8 +16,8 @@ class DashboardViewModel {
             ProfileView()
         case 2:
             LittleBloomView()
-//        case 3:
-//            return
+        case 3:
+            BabyJournelView()
 //        case 4:
 //            return
         default:

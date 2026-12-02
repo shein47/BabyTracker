@@ -30,7 +30,7 @@ struct ProfileConstant {
     static let male = "Male"
     static let female = "Female"
     static let noImgSelected = "No Image Selected"
-    static let chooseBabyImg = "Choose Baby Image"
+    static let chooseImg = "Choose Image"
 }
 
 enum AssetNames {
@@ -53,4 +53,8 @@ enum AppColors {
     static let espressoBrown = Color(hex: "#322820")
     static let camelBrown = Color(hex: "#9b7c62")
     static let sandstone = Color(hex: "#c1b3a0")
+    static let journwlBg = Color(hex: "#ede0d4")
+    static let c2 = Color(hex: "#f0ead2")
+    static let c3 = Color(hex: "#fbf2c0")
+    static let journelCardBg = Color(hex: "#b6a690")
 }
