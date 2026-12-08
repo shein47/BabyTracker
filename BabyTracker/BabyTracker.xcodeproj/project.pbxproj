@@ -17,6 +17,11 @@
 		BF2A91982E4EFBE7008A8D26 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */; };
 		BF3D5CE83080A34C00C60A5F /* BabyJournelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5CE73080A34C00C60A5F /* BabyJournelView.swift */; };
 		BF3D5D0630B894F900C60A5F /* BabyJournelModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D0530B894F900C60A5F /* BabyJournelModel.swift */; };
+		BF3D5D0930C7DC3100C60A5F /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D0830C7DC3100C60A5F /* .gitignore */; };
+		BF3D5D0C30C7E11500C60A5F /* GeminiAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D0B30C7E11500C60A5F /* GeminiAIService.swift */; };
+		BF3D5D0F30C7E34B00C60A5F /* GeminiModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D0E30C7E34B00C60A5F /* GeminiModels.swift */; };
+		BF3D5D1130C7E78C00C60A5F /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D1030C7E78C00C60A5F /* ChatViewModel.swift */; };
+		BF3D5D1330C7E87600C60A5F /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D1230C7E87600C60A5F /* ChatView.swift */; };
 		BF4F8C162E5437F400A49126 /* ProfileDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF4F8C152E5437F400A49126 /* ProfileDataModel.swift */; };
 		BF6445692FBC62560077E75B /* LittleBloomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6445682FBC62560077E75B /* LittleBloomView.swift */; };
 		BF88DA9D2E50C8140097DA29 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */; };
@@ -63,6 +68,13 @@
 		BF2A91972E4EFBE7008A8D26 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		BF3D5CE73080A34C00C60A5F /* BabyJournelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyJournelView.swift; sourceTree = "<group>"; };
 		BF3D5D0530B894F900C60A5F /* BabyJournelModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyJournelModel.swift; sourceTree = "<group>"; };
+		BF3D5D0730C7D9FB00C60A5F /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		BF3D5D0830C7DC3100C60A5F /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		BF3D5D0A30C7E07900C60A5F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BF3D5D0B30C7E11500C60A5F /* GeminiAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiAIService.swift; sourceTree = "<group>"; };
+		BF3D5D0E30C7E34B00C60A5F /* GeminiModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiModels.swift; sourceTree = "<group>"; };
+		BF3D5D1030C7E78C00C60A5F /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		BF3D5D1230C7E87600C60A5F /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
 		BF4F8C152E5437F400A49126 /* ProfileDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDataModel.swift; sourceTree = "<group>"; };
 		BF6445682FBC62560077E75B /* LittleBloomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LittleBloomView.swift; sourceTree = "<group>"; };
 		BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
@@ -126,6 +138,7 @@
 		BF272D192E4DB29B00C28527 /* BabyTracker */ = {
 			isa = PBXGroup;
 			children = (
+				BF3D5D0A30C7E07900C60A5F /* Info.plist */,
 				BFBD42FC2E4F38FD00D608B1 /* Helper */,
 				BFBD42F52E4F186100D608B1 /* Resource */,
 				BF2A91942E4EFB79008A8D26 /* Models */,
@@ -135,6 +148,8 @@
 				BF272D202E4DB29C00C28527 /* Assets.xcassets */,
 				BF272D222E4DB29C00C28527 /* Preview Content */,
 				BF272D462E4DB50600C28527 /* Launch Screen.storyboard */,
+				BF3D5D0730C7D9FB00C60A5F /* Secrets.xcconfig */,
+				BF3D5D0830C7DC3100C60A5F /* .gitignore */,
 			);
 			path = BabyTracker;
 			sourceTree = "<group>";
@@ -171,6 +186,8 @@
 				BF4F8C152E5437F400A49126 /* ProfileDataModel.swift */,
 				BFBE6087303C6D3200CBFEB9 /* BabyGrowthModel.swift */,
 				BF3D5D0530B894F900C60A5F /* BabyJournelModel.swift */,
+				BF3D5D0E30C7E34B00C60A5F /* GeminiModels.swift */,
+				BF3D5D1030C7E78C00C60A5F /* ChatViewModel.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -183,6 +200,7 @@
 				BFBD43032E4F632700D608B1 /* ProfileView.swift */,
 				BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */,
 				BF3D5CE73080A34C00C60A5F /* BabyJournelView.swift */,
+				BF3D5D1230C7E87600C60A5F /* ChatView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -196,6 +214,14 @@
 			path = ViewModels;
 			sourceTree = "<group>";
 		};
+		BF3D5D0D30C7E12400C60A5F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BF3D5D0B30C7E11500C60A5F /* GeminiAIService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
 		BFBD42F52E4F186100D608B1 /* Resource */ = {
 			isa = PBXGroup;
 			children = (
@@ -207,6 +233,7 @@
 		BFBD42FC2E4F38FD00D608B1 /* Helper */ = {
 			isa = PBXGroup;
 			children = (
+				BF3D5D0D30C7E12400C60A5F /* Services */,
 				BFBD42F82E4F2F7800D608B1 /* TrackerUtils.swift */,
 				BFBD42FD2E4F391D00D608B1 /* TrackerExtensions.swift */,
 				BFA98B7B2E52E231002AE074 /* ImagePicker.swift */,
@@ -319,6 +346,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BF3D5D0930C7DC3100C60A5F /* .gitignore in Resources */,
 				BF272D472E4DB50600C28527 /* Launch Screen.storyboard in Resources */,
 				BF272D242E4DB29C00C28527 /* Preview Assets.xcassets in Resources */,
 				BF272D212E4DB29C00C28527 /* Assets.xcassets in Resources */,
@@ -351,13 +379,17 @@
 				BF2A91982E4EFBE7008A8D26 /* DashboardView.swift in Sources */,
 				BF88DA9D2E50C8140097DA29 /* EditProfileView.swift in Sources */,
 				BFA98B7C2E52E231002AE074 /* ImagePicker.swift in Sources */,
+				BF3D5D0F30C7E34B00C60A5F /* GeminiModels.swift in Sources */,
 				BFBD42F42E4F175A00D608B1 /* TrackerModel.swift in Sources */,
 				BF3D5CE83080A34C00C60A5F /* BabyJournelView.swift in Sources */,
 				BFA98B7E2E52EA73002AE074 /* Constants.swift in Sources */,
 				BF4F8C162E5437F400A49126 /* ProfileDataModel.swift in Sources */,
 				BFBE6088303C6D3200CBFEB9 /* BabyGrowthModel.swift in Sources */,
 				BFBD43022E4F629A00D608B1 /* DashboardViewModel.swift in Sources */,
+				BF3D5D1130C7E78C00C60A5F /* ChatViewModel.swift in Sources */,
+				BF3D5D1330C7E87600C60A5F /* ChatView.swift in Sources */,
 				BFBD42FE2E4F391D00D608B1 /* TrackerExtensions.swift in Sources */,
+				BF3D5D0C30C7E11500C60A5F /* GeminiAIService.swift in Sources */,
 				BFBD43042E4F632700D608B1 /* ProfileView.swift in Sources */,
 				BF6445692FBC62560077E75B /* LittleBloomView.swift in Sources */,
 				BFBE608A303C6DCD00CBFEB9 /* LittleBloomViewModel.swift in Sources */,
@@ -520,6 +552,7 @@
 		};
 		BF272D3E2E4DB29C00C28527 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF3D5D0730C7D9FB00C60A5F /* Secrets.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -528,6 +561,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"BabyTracker/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BabyTracker/Info.plist;
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to select an image.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -550,6 +584,7 @@
 		};
 		BF272D3F2E4DB29C00C28527 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF3D5D0730C7D9FB00C60A5F /* Secrets.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -558,6 +593,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"BabyTracker/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BabyTracker/Info.plist;
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to select an image.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

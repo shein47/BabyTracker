@@ -1,0 +1,9 @@
+# Ignore API secrets
+Secrets.xcconfig
+
+# macOS files
+.DS_Store
+
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
