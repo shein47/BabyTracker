@@ -50,14 +50,14 @@ Key implementation details:
 ## Screenshots
 
 <p align="center">
-  <img src="BabyTracker/Screenshots/Dashboard.png" width="200" />
-  <img src="BabyTracker/Screenshots/Profile.png" width="200" />
-  <img src="BabyTracker/Screenshots/ProfileEdit.png" width="200" />
-  <img src="BabyTracker/Screenshots/LittleBloomEmpty.png" width="200" />
-  <img src="BabyTracker/Screenshots/LittleBloomAdded.png" width="200" />
-  <img src="BabyTracker/Screenshots/BabyJournel.png" width="200" />
-  <img src="BabyTracker/Screenshots/AIAssistantEmpty.png" width="200" />
-  <img src="BabyTracker/Screenshots/AIAssistantChat.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/Dashboard.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/Profile.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/ProfileEdit.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/LittleBloomEmpty.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/LittleBloomAdded.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/BabyJournel.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/AIAssistantEmpty.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/AIAssistantChat.png" width="200" />
 </p>
 
 ## API Configuration
