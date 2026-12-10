@@ -24,7 +24,7 @@
 		BF3D5D1330C7E87600C60A5F /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D1230C7E87600C60A5F /* ChatView.swift */; };
 		BF3D5D1D30CA8D8E00C60A5F /* AIAssistantEmpty.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1530CA8D8E00C60A5F /* AIAssistantEmpty.png */; };
 		BF3D5D1E30CA8D8E00C60A5F /* BabyJournel.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1630CA8D8E00C60A5F /* BabyJournel.png */; };
-		BF3D5D1F30CA8D8E00C60A5F /* DashBoard Screen.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1730CA8D8E00C60A5F /* DashBoard Screen.png */; };
+		BF3D5D1F30CA8D8E00C60A5F /* DashBoard.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1730CA8D8E00C60A5F /* DashBoard.png */; };
 		BF3D5D2030CA8D8E00C60A5F /* LittleBloomEmpty.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1830CA8D8E00C60A5F /* LittleBloomEmpty.png */; };
 		BF3D5D2130CA8D8E00C60A5F /* Profile.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1930CA8D8E00C60A5F /* Profile.png */; };
 		BF3D5D2230CA8D8E00C60A5F /* AIAssistantChat.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1A30CA8D8E00C60A5F /* AIAssistantChat.png */; };
@@ -85,7 +85,7 @@
 		BF3D5D1230C7E87600C60A5F /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
 		BF3D5D1530CA8D8E00C60A5F /* AIAssistantEmpty.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AIAssistantEmpty.png; sourceTree = "<group>"; };
 		BF3D5D1630CA8D8E00C60A5F /* BabyJournel.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BabyJournel.png; sourceTree = "<group>"; };
-		BF3D5D1730CA8D8E00C60A5F /* DashBoard Screen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DashBoard Screen.png"; sourceTree = "<group>"; };
+		BF3D5D1730CA8D8E00C60A5F /* DashBoard.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DashBoard.png; sourceTree = "<group>"; };
 		BF3D5D1830CA8D8E00C60A5F /* LittleBloomEmpty.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = LittleBloomEmpty.png; sourceTree = "<group>"; };
 		BF3D5D1930CA8D8E00C60A5F /* Profile.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Profile.png; sourceTree = "<group>"; };
 		BF3D5D1A30CA8D8E00C60A5F /* AIAssistantChat.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AIAssistantChat.png; sourceTree = "<group>"; };
@@ -245,7 +245,7 @@
 				BF3D5D1A30CA8D8E00C60A5F /* AIAssistantChat.png */,
 				BF3D5D1530CA8D8E00C60A5F /* AIAssistantEmpty.png */,
 				BF3D5D1630CA8D8E00C60A5F /* BabyJournel.png */,
-				BF3D5D1730CA8D8E00C60A5F /* DashBoard Screen.png */,
+				BF3D5D1730CA8D8E00C60A5F /* DashBoard.png */,
 				BF3D5D1C30CA8D8E00C60A5F /* LittleBloomAdded.png */,
 				BF3D5D1830CA8D8E00C60A5F /* LittleBloomEmpty.png */,
 				BF3D5D1930CA8D8E00C60A5F /* Profile.png */,
@@ -389,7 +389,7 @@
 				BF3D5D2030CA8D8E00C60A5F /* LittleBloomEmpty.png in Resources */,
 				BF3D5D2230CA8D8E00C60A5F /* AIAssistantChat.png in Resources */,
 				BF3D5D2330CA8D8E00C60A5F /* ProfileEdit.png in Resources */,
-				BF3D5D1F30CA8D8E00C60A5F /* DashBoard Screen.png in Resources */,
+				BF3D5D1F30CA8D8E00C60A5F /* DashBoard.png in Resources */,
 				BF3D5D2130CA8D8E00C60A5F /* Profile.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
