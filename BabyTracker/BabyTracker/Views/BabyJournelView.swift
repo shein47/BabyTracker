@@ -58,14 +58,15 @@ struct JournelCardView: View {
                     .aspectRatio(contentMode: .fill)
                     .frame(maxHeight: .infinity)
                     .frame(width: 120)
+                    .clipped()
             } else {
                 Image(systemName: "photo")
                     .resizable()
                     .aspectRatio(contentMode: .fill)
                     .frame(maxHeight: .infinity)
                     .frame(width: 120)
+                    .clipped()
             }
-            Spacer()
             VStack(alignment: .leading) {
                 Spacer()
                 Text(journelModel.title)

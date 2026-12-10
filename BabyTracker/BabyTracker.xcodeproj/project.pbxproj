@@ -22,6 +22,14 @@
 		BF3D5D0F30C7E34B00C60A5F /* GeminiModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D0E30C7E34B00C60A5F /* GeminiModels.swift */; };
 		BF3D5D1130C7E78C00C60A5F /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D1030C7E78C00C60A5F /* ChatViewModel.swift */; };
 		BF3D5D1330C7E87600C60A5F /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D5D1230C7E87600C60A5F /* ChatView.swift */; };
+		BF3D5D1D30CA8D8E00C60A5F /* AIAssistantEmpty.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1530CA8D8E00C60A5F /* AIAssistantEmpty.png */; };
+		BF3D5D1E30CA8D8E00C60A5F /* BabyJournel.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1630CA8D8E00C60A5F /* BabyJournel.png */; };
+		BF3D5D1F30CA8D8E00C60A5F /* DashBoard Screen.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1730CA8D8E00C60A5F /* DashBoard Screen.png */; };
+		BF3D5D2030CA8D8E00C60A5F /* LittleBloomEmpty.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1830CA8D8E00C60A5F /* LittleBloomEmpty.png */; };
+		BF3D5D2130CA8D8E00C60A5F /* Profile.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1930CA8D8E00C60A5F /* Profile.png */; };
+		BF3D5D2230CA8D8E00C60A5F /* AIAssistantChat.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1A30CA8D8E00C60A5F /* AIAssistantChat.png */; };
+		BF3D5D2330CA8D8E00C60A5F /* ProfileEdit.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1B30CA8D8E00C60A5F /* ProfileEdit.png */; };
+		BF3D5D2430CA8D8E00C60A5F /* LittleBloomAdded.png in Resources */ = {isa = PBXBuildFile; fileRef = BF3D5D1C30CA8D8E00C60A5F /* LittleBloomAdded.png */; };
 		BF4F8C162E5437F400A49126 /* ProfileDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF4F8C152E5437F400A49126 /* ProfileDataModel.swift */; };
 		BF6445692FBC62560077E75B /* LittleBloomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6445682FBC62560077E75B /* LittleBloomView.swift */; };
 		BF88DA9D2E50C8140097DA29 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */; };
@@ -75,6 +83,14 @@
 		BF3D5D0E30C7E34B00C60A5F /* GeminiModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiModels.swift; sourceTree = "<group>"; };
 		BF3D5D1030C7E78C00C60A5F /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
 		BF3D5D1230C7E87600C60A5F /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		BF3D5D1530CA8D8E00C60A5F /* AIAssistantEmpty.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AIAssistantEmpty.png; sourceTree = "<group>"; };
+		BF3D5D1630CA8D8E00C60A5F /* BabyJournel.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BabyJournel.png; sourceTree = "<group>"; };
+		BF3D5D1730CA8D8E00C60A5F /* DashBoard Screen.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "DashBoard Screen.png"; sourceTree = "<group>"; };
+		BF3D5D1830CA8D8E00C60A5F /* LittleBloomEmpty.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = LittleBloomEmpty.png; sourceTree = "<group>"; };
+		BF3D5D1930CA8D8E00C60A5F /* Profile.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Profile.png; sourceTree = "<group>"; };
+		BF3D5D1A30CA8D8E00C60A5F /* AIAssistantChat.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = AIAssistantChat.png; sourceTree = "<group>"; };
+		BF3D5D1B30CA8D8E00C60A5F /* ProfileEdit.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ProfileEdit.png; sourceTree = "<group>"; };
+		BF3D5D1C30CA8D8E00C60A5F /* LittleBloomAdded.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = LittleBloomAdded.png; sourceTree = "<group>"; };
 		BF4F8C152E5437F400A49126 /* ProfileDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDataModel.swift; sourceTree = "<group>"; };
 		BF6445682FBC62560077E75B /* LittleBloomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LittleBloomView.swift; sourceTree = "<group>"; };
 		BF88DA9C2E50C8140097DA29 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
@@ -138,6 +154,7 @@
 		BF272D192E4DB29B00C28527 /* BabyTracker */ = {
 			isa = PBXGroup;
 			children = (
+				BF3D5D1430CA8CCA00C60A5F /* Screenshots */,
 				BF3D5D0A30C7E07900C60A5F /* Info.plist */,
 				BFBD42FC2E4F38FD00D608B1 /* Helper */,
 				BFBD42F52E4F186100D608B1 /* Resource */,
@@ -220,6 +237,21 @@
 				BF3D5D0B30C7E11500C60A5F /* GeminiAIService.swift */,
 			);
 			path = Services;
+			sourceTree = "<group>";
+		};
+		BF3D5D1430CA8CCA00C60A5F /* Screenshots */ = {
+			isa = PBXGroup;
+			children = (
+				BF3D5D1A30CA8D8E00C60A5F /* AIAssistantChat.png */,
+				BF3D5D1530CA8D8E00C60A5F /* AIAssistantEmpty.png */,
+				BF3D5D1630CA8D8E00C60A5F /* BabyJournel.png */,
+				BF3D5D1730CA8D8E00C60A5F /* DashBoard Screen.png */,
+				BF3D5D1C30CA8D8E00C60A5F /* LittleBloomAdded.png */,
+				BF3D5D1830CA8D8E00C60A5F /* LittleBloomEmpty.png */,
+				BF3D5D1930CA8D8E00C60A5F /* Profile.png */,
+				BF3D5D1B30CA8D8E00C60A5F /* ProfileEdit.png */,
+			);
+			path = Screenshots;
 			sourceTree = "<group>";
 		};
 		BFBD42F52E4F186100D608B1 /* Resource */ = {
@@ -348,9 +380,17 @@
 			files = (
 				BF3D5D0930C7DC3100C60A5F /* .gitignore in Resources */,
 				BF272D472E4DB50600C28527 /* Launch Screen.storyboard in Resources */,
+				BF3D5D1D30CA8D8E00C60A5F /* AIAssistantEmpty.png in Resources */,
 				BF272D242E4DB29C00C28527 /* Preview Assets.xcassets in Resources */,
 				BF272D212E4DB29C00C28527 /* Assets.xcassets in Resources */,
 				BFBD42FB2E4F349800D608B1 /* DashboardIcons.json in Resources */,
+				BF3D5D2430CA8D8E00C60A5F /* LittleBloomAdded.png in Resources */,
+				BF3D5D1E30CA8D8E00C60A5F /* BabyJournel.png in Resources */,
+				BF3D5D2030CA8D8E00C60A5F /* LittleBloomEmpty.png in Resources */,
+				BF3D5D2230CA8D8E00C60A5F /* AIAssistantChat.png in Resources */,
+				BF3D5D2330CA8D8E00C60A5F /* ProfileEdit.png in Resources */,
+				BF3D5D1F30CA8D8E00C60A5F /* DashBoard Screen.png in Resources */,
+				BF3D5D2130CA8D8E00C60A5F /* Profile.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
