@@ -50,14 +50,14 @@ Key implementation details:
 ## Screenshots
 
 <p align="center">
-  <img src="Screenshots/Dashboard.png" width="200" />
-  <img src="Screenshots/Profile.png" width="200" />
-  <img src="Screenshots/ProfileEdit.png" width="200" />
-  <img src="Screenshots/LittleBloomEmpty.png" width="200" />
-  <img src="Screenshots/LittleBloomAdded.png" width="200" />
-  <img src="Screenshots/BabyJournel.png" width="200" />
-  <img src="Screenshots/AIAssistantEmpty.png" width="200" />
-  <img src="Screenshots/AIAssistantChat.png" width="200" />
+  <img src="BabyTracker/Screenshots/Dashboard.png" width="200" />
+  <img src="BabyTracker/Screenshots/Profile.png" width="200" />
+  <img src="BabyTracker/Screenshots/ProfileEdit.png" width="200" />
+  <img src="BabyTracker/Screenshots/LittleBloomEmpty.png" width="200" />
+  <img src="BabyTracker/Screenshots/LittleBloomAdded.png" width="200" />
+  <img src="BabyTracker/Screenshots/BabyJournel.png" width="200" />
+  <img src="BabyTracker/Screenshots/AIAssistantEmpty.png" width="200" />
+  <img src="BabyTracker/Screenshots/AIAssistantChat.png" width="200" />
 </p>
 
 ## API Configuration
