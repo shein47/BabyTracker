@@ -50,7 +50,7 @@ Key implementation details:
 ## Screenshots
 
 <p align="center">
-  <img src="BabyTracker/BabyTracker/Screenshots/Dashboard.png" width="200" />
+  <img src="BabyTracker/BabyTracker/Screenshots/DashBoard.png" width="200" />
   <img src="BabyTracker/BabyTracker/Screenshots/Profile.png" width="200" />
   <img src="BabyTracker/BabyTracker/Screenshots/ProfileEdit.png" width="200" />
   <img src="BabyTracker/BabyTracker/Screenshots/LittleBloomEmpty.png" width="200" />
